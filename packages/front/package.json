@@ -11,24 +11,24 @@
         "preview": "vite preview"
     },
     "dependencies": {
-        "@tanstack/react-query": "^5.105.0",
-        "@trpc/client": "^11.22.1",
-        "@trpc/react-query": "^11.22.1",
-        "@trpc/server": "^11.22.1",
+        "@tanstack/react-query": "^5.108.4",
+        "@trpc/client": "^11.32.2",
+        "@trpc/react-query": "^11.28.5",
+        "@trpc/server": "^11.32.2",
         "react": "^19.3.1",
         "react-dom": "^19.3.1"
     },
     "devDependencies": {
-        "@pandacss/dev": "^2.4.0",
-        "@types/react": "^19.3.0",
+        "@pandacss/dev": "^2.6.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
-        "@typescript-eslint/eslint-plugin": "^8.72.1",
-        "@typescript-eslint/parser": "^8.72.1",
+        "@typescript-eslint/eslint-plugin": "^8.74.0",
+        "@typescript-eslint/parser": "^8.74.0",
         "@vitejs/plugin-react-swc": "^4.3.3",
-        "eslint": "^10.13.0",
+        "eslint": "^10.16.0",
         "eslint-plugin-react-hooks": "^7.1.1",
-        "eslint-plugin-react-refresh": "^0.5.7",
+        "eslint-plugin-react-refresh": "^0.5.8",
         "typescript": "^7.0.2",
-        "vite": "^8.3.5"
+        "vite": "^8.4.0"
     }
 }
